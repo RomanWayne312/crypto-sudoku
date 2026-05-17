@@ -1,0 +1,22 @@
+:root {
+  --bg: #070b14;
+  --bg-elevated: #11182a;
+  --bg-glass: rgb(17 24 42 / 82%);
+  --text: #e7edf9;
+  --text-muted: #96a6cc;
+  --accent: #16d9a0;
+  --accent-soft: rgb(22 217 160 / 18%);
+  --line: rgb(131 152 208 / 20%);
+  --danger: #ff5a7a;
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+
+  --shadow: 0 14px 36px rgb(0 0 0 / 38%);
+  --space-1: 0.5rem;
+  --space-2: 0.75rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2rem;
+}
